@@ -1,26 +1,27 @@
 {
   "client.dll": {
-    "dwCSGOInput": 39280992,
-    "dwEntityList": 40982568,
-    "dwGameEntitySystem": 40982568,
+    "dwCSGOInput": 39273824,
+    "dwEntityList": 40977840,
+    "dwGameEntitySystem": 40977840,
     "dwGameEntitySystem_highestEntityIndex": 8480,
-    "dwGameRules": 39177808,
-    "dwGlobalVars": 35831448,
-    "dwGlowManager": 39177824,
-    "dwLocalPlayerController": 39026696,
-    "dwLocalPlayerPawn": 39192216,
-    "dwPlantedC4": 38570192,
-    "dwPrediction": 39191968,
-    "dwSensitivity": 39180696,
+    "dwGameRules": 39183352,
+    "dwGlobalVars": 35826384,
+    "dwGlowManager": 39170320,
+    "dwLocalPlayerController": 39019264,
+    "dwLocalPlayerPawn": 39185080,
+    "dwPlantedC4": 38555496,
+    "dwPrediction": 39184832,
+    "dwSensitivity": 39173192,
     "dwSensitivity_sensitivity": 88,
-    "dwViewAngles": 39282664,
-    "dwViewMatrix": 39217424,
-    "dwViewRender": 39214368,
-    "dwWeaponC4": 38554256
+    "dwServerConfirmedReservation": 39278408,
+    "dwViewAngles": 39275496,
+    "dwViewMatrix": 39207888,
+    "dwViewRender": 39210392,
+    "dwWeaponC4": 38546432
   },
   "engine2.dll": {
-    "dwBuildNumber": 6410216,
-    "dwNetworkGameClient": 9547712,
+    "dwBuildNumber": 7023896,
+    "dwNetworkGameClient": 10156912,
     "dwNetworkGameClient_clientTickCount": 920,
     "dwNetworkGameClient_deltaTick": 588,
     "dwNetworkGameClient_isBackgroundMap": 2888767,
@@ -28,17 +29,17 @@
     "dwNetworkGameClient_maxClients": 576,
     "dwNetworkGameClient_serverTickCount": 588,
     "dwNetworkGameClient_signOnState": 560,
-    "dwWindowHeight": 9564980,
-    "dwWindowWidth": 9564976
+    "dwWindowHeight": 10175188,
+    "dwWindowWidth": 10175184
   },
   "inputsystem.dll": {
     "dwInputSystem": 289728
   },
   "matchmaking.dll": {
-    "dwGameTypes": 1773520
+    "dwGameTypes": 1765312
   },
   "soundsystem.dll": {
-    "dwSoundSystem": 5460816,
+    "dwSoundSystem": 5448816,
     "dwSoundSystem_engineViewData": 108
   }
 }
