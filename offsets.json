@@ -1,8 +1,10 @@
 {
   "client.dll": {
+    "airSpreadScalePointer": 38546576,
+    "commandClockConversion": 12198832,
+    "controllerCurrentCommand": 1920,
     "dwCSGOInput": 39273824,
-    "dwEntityList": 40977840,
-    "dwGameEntitySystem": 40977840,
+    "dwEntityList": 40977808,
     "dwGameEntitySystem_highestEntityIndex": 8480,
     "dwGameRules": 39183352,
     "dwGlobalVars": 35826384,
@@ -13,11 +15,28 @@
     "dwPrediction": 39184832,
     "dwSensitivity": 39173192,
     "dwSensitivity_sensitivity": 88,
-    "dwServerConfirmedReservation": 39278408,
     "dwViewAngles": 39275496,
     "dwViewMatrix": 39207888,
     "dwViewRender": 39210392,
-    "dwWeaponC4": 38546432
+    "dwWeaponC4": 38546432,
+    "fireRenderTimeOffset": 7576,
+    "jumpImpulsePointer": 38975096,
+    "modelState": 448,
+    "runtimeHitboxBoneName": 16,
+    "runtimeHitboxCount": 40,
+    "runtimeHitboxEntries": 48,
+    "runtimeHitboxSetStride": 72,
+    "runtimeHitboxSets": 352,
+    "runtimeHitboxStride": 112,
+    "runtimeModelMeshCount": 112,
+    "runtimeModelMeshes": 120,
+    "strafingBiasPointer": 38546864,
+    "strafingEnabledPointer": 38546848,
+    "strafingScalePointer": 38546880,
+    "teammatesAreEnemiesPointer": 38494272,
+    "teammatesAreEnemiesValue": 88,
+    "userCommandArray": 35777648,
+    "weaponDataPointer": 904
   },
   "engine2.dll": {
     "dwBuildNumber": 7023896,
@@ -29,8 +48,8 @@
     "dwNetworkGameClient_maxClients": 576,
     "dwNetworkGameClient_serverTickCount": 588,
     "dwNetworkGameClient_signOnState": 560,
-    "dwWindowHeight": 10175188,
-    "dwWindowWidth": 10175184
+    "dwWindowHeight": 10175196,
+    "dwWindowWidth": 10175192
   },
   "inputsystem.dll": {
     "dwInputSystem": 289728
@@ -39,7 +58,7 @@
     "dwGameTypes": 1765312
   },
   "soundsystem.dll": {
-    "dwSoundSystem": 5448816,
+    "dwSoundSystem": 5448768,
     "dwSoundSystem_engineViewData": 108
   }
 }
